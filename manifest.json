@@ -1,0 +1,23 @@
+{
+  "name": "Anthony J. Politza, PhD — Researcher & Builder",
+  "short_name": "Anthony Politza",
+  "description": "Researcher & Builder at the intersection of machine learning and systems engineering. PhD from Carnegie Mellon University.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f9fa",
+  "theme_color": "#4361ee",
+  "icons": [
+    {
+      "src": "images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
